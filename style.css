@@ -1,0 +1,159 @@
+:root { --bg: #f6f8fb; --fg: #444444; --accent: #14b8a6; }
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  padding: 1rem 0;
+  background: linear-gradient(135deg, #57ACFB 1%, #9FC5E8 64%, #D9D9D9 100%) fixed;
+  color: var(--fg);
+  font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.site-header, .site-footer { 
+  width: min(960px, calc(100% - 64px)); 
+  margin: 1rem auto; 
+  border-radius: 16px; 
+}
+.site-footer {
+  margin-bottom: 2rem;
+}
+.header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+
+.container { 
+  width: min(960px, calc(100% - 64px)); 
+  margin: 1.5rem auto; 
+  border-radius: 16px; 
+  /* display: grid; place-items: center; */
+}
+
+.glass {
+  padding: 16px 24px; 
+  backdrop-filter: blur(16px) saturate(120%);
+  background: color-mix(in oklab, white 40%, transparent);
+  border: 1px solid #ffffff40; box-shadow: 0 20px 60px #00000022;
+}
+.io { display: grid; gap: 12px; }
+.io-horizontal { grid-template-columns: 1fr auto 1fr; align-items: stretch; }
+.buttons.vertical { display: grid; gap: 8px; align-content: center; }
+textarea {
+  width: 100%; min-height: 160px; padding: 12px; border-radius: 12px;
+  border: 1px solid #e5e7eb55; background: #ffffffb8; color: inherit; resize: vertical;
+}
+.buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+button {
+  padding: 10px 14px; border-radius: 999px; border: 1px solid transparent; cursor: pointer;
+  background: var(--accent); color: white; font-weight: 600; letter-spacing: .01em;
+}
+button:hover { filter: brightness(1.05); }
+.note { opacity: .7; font-size: .9rem; margin: 8px 0 0; }
+
+/* tools */
+.tools { margin-top: 24px; }
+.cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+
+/* フッターカードのスタイル */
+.site-footer .card {
+  padding: 14px;
+  border-radius: 14px;
+  background: color-mix(in oklab, white 30%, transparent);
+  border: 1px solid #ffffff40; 
+  box-shadow: 0 20px 60px #00000022;
+}
+
+.card-title { font-weight: 700; margin-bottom: 6px; }
+.card-desc { font-size: .9rem; opacity: .8; margin-bottom: 10px; }
+
+/* オプションエリアのスタイル */
+.options {
+  margin-bottom: 16px;
+  padding: 12px;
+}
+
+.option-group {
+  margin-bottom: 8px;
+}
+
+.option-group:last-child {
+  margin-bottom: 0;
+}
+
+.option-label {
+  font-weight: 600;
+  margin-right: 12px;
+}
+
+.radio-option {
+  margin-right: 12px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  margin-right: 4px;
+  accent-color: var(--accent);
+}
+
+.radio-option:last-child {
+  margin-right: 0;
+}
+
+/* 矢印コンテナのスタイル */
+.arrow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: var(--accent);
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+.brand { 
+  font-size: 1.4rem; 
+  font-weight: 800; 
+  letter-spacing: .02em; 
+  text-decoration: none;
+  color: inherit;
+}
+.brand:hover {
+  opacity: 0.8;
+}
+.title { margin: 0 0 12px; font-size: 1.4rem; }
+.subtitle { margin: 0 0 12px; font-size: 1.4rem; }
+.tagline { opacity: .8; font-size: .95rem; }
+
+/* フッターカードリンクのスタイル */
+.site-footer a.card {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.site-footer a.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 25px 70px #00000033;
+}
+
+.site-footer .card-action {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: all 0.3s ease;
+}
+
+.site-footer a.card:hover .card-action {
+  background: #0f9488;
+  transform: scale(1.05);
+}
