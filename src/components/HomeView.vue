@@ -23,7 +23,7 @@
 .description-section {
   margin-bottom: 2rem;
   padding: 2rem;
-  text-align: center;
+  text-align: left;
 }
 
 .description-text {
